@@ -1,0 +1,9 @@
+Category,Path,True label,Probability,View
+TP,WITH MUCOSAL\546.jpg,1,0.9982,both
+TP,WITH RIGHT\114.jpg,1,0.9954,right
+TN,WITHOUT LEFT\560.jpg,0,0.0,left
+TN,WITHOUT RIGHT\265.jpg,0,0.0,right
+FP,WITHOUT RIGHT\440.jpg,0,0.2609,right
+FP,WITHOUT RIGHT\86.jpg,0,0.9131,right
+FN,WITH MUCOSAL\120.jpg,1,0.0188,both
+FN,WITH MUCOSAL\238.jpg,1,0.1343,both

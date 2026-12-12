@@ -1,0 +1,933 @@
+path,label,vis,pred,raw_answer
+WITH LEFT\102.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\107.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\111.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\113.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\115.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\119.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\129.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\136.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\147.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\148.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\170.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\173.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\177.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\19.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\32.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\34.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\36.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\40.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\48.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\6.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\71.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\73.jpg,1,left,1,"{""label"": 1}
+"
+WITH LEFT\89.jpg,1,left,1,"{""label"": 1}
+"
+WITH MUCOSAL\102.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\107.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\111.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\113.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\115.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\119.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\129.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\136.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\147.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\148.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\170.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\173.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\177.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\181.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\185.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\19.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\195.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\208.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\217.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\221.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\228.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\230.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\235.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\241.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\247.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\250.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\251.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\256.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\267.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\277.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\278.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\287.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\296.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\299.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\303.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\317.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\32.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\326.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\332.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\333.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\34.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\346.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\358.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\36.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\373.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\375.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\384.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\392.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\397.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\40.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\404.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\408.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\423.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\430.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\431.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\434.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\449.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\450.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\456.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\463.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\466.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\48.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\483.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\488.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\499.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\510.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\515.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\517.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\518.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\519.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\533.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\543.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\549.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\553.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\561.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\571.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\573.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\593.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\597.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\598.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\599.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\6.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\620.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\622.jpg,1,both,1,"{""label"": 1}
+"
+WITH MUCOSAL\71.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\73.jpg,1,both,0,"{""label"": 0}
+"
+WITH MUCOSAL\89.jpg,1,both,0,"{""label"": 0}
+"
+WITH RIGHT\102.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\107.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\111.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\113.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\115.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\119.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\129.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\136.jpg,1,right,0,"{""label"": 0}
+"
+WITH RIGHT\147.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\148.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\170.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\173.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\177.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\181.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\185.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\19.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\195.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\208.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\217.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\221.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\228.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\230.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\235.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\241.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\247.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\250.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\251.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\256.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\267.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\277.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\278.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\287.jpg,1,right,0,"{""label"": 0}
+"
+WITH RIGHT\32.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\34.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\36.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\40.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\48.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\6.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\71.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\73.jpg,1,right,1,"{""label"": 1}
+"
+WITH RIGHT\89.jpg,1,right,1,"{""label"": 1}
+"
+WITHOUT LEFT\102.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\107.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\111.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\113.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\115.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\119.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\129.jpg,0,left,0,"{""label"": 0}
+"
+WITHOUT LEFT\136.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\147.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\148.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\170.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\173.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\177.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\181.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\185.jpg,0,left,0,"{""label"": 0}
+"
+WITHOUT LEFT\19.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\195.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\208.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\217.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\221.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\228.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\230.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\235.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\241.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\247.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\250.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\251.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\256.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\267.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\277.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\278.jpg,0,left,0,"{""label"": 0}
+"
+WITHOUT LEFT\287.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\296.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\299.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\303.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\317.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\32.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\326.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\332.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\333.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\34.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\346.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\358.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\36.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\373.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\375.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\384.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\392.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\397.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\40.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\404.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\408.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\423.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\430.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\431.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\434.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\449.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\450.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\456.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\463.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\466.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\48.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\483.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\488.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\499.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\510.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\515.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\517.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\518.jpg,0,left,0,"{""label"": 0}
+"
+WITHOUT LEFT\519.jpg,0,left,0,"{""label"": 0}
+"
+WITHOUT LEFT\533.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\543.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\549.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\553.jpg,0,left,0,"{""label"": 0}
+"
+WITHOUT LEFT\561.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\571.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\573.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\6.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\71.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\73.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT LEFT\89.jpg,0,left,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\102.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\107.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\111.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\113.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\115.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\119.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\129.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\136.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\147.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\148.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\170.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\173.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\177.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\181.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\185.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\19.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\195.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\208.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\217.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\221.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\228.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\230.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\235.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\241.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\247.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\250.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\251.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\256.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\267.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\277.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\278.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\287.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\296.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\299.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\303.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\317.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\32.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\326.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\332.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\333.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\34.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\346.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\358.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\36.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\373.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\375.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\384.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\392.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\397.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\40.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\404.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\408.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\423.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\430.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\431.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\434.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\449.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\450.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\456.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\463.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\466.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\48.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\483.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\488.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\499.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\510.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\515.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\517.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\518.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\519.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\533.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\543.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\549.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\553.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\561.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\571.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\573.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\593.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\597.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\598.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\599.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\6.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\620.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\622.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\625.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\631.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\641.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\642.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\646.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\651.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\659.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\673.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\678.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\681.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\694.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\696.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\705.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\71.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\712.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\721.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\722.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\73.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\738.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\746.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\755.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\760.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\768.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\775.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\778.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\781.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\793.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\797.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\801.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\809.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\817.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\826.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\829.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\832.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\844.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\849.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\860.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\864.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\866.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\871.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\885.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\89.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\890.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\899.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\907.jpg,0,both,1,"{""label"": 1}
+"
+WITHOUT MUCOSAL\915.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\918.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\922.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT MUCOSAL\925.jpg,0,both,0,"{""label"": 0}
+"
+WITHOUT RIGHT\102.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\107.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\111.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\113.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\115.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\119.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\129.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\136.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\147.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\148.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\170.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\173.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\177.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\181.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\185.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\19.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\195.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\208.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\217.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\221.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\228.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\230.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\235.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\241.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\247.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\250.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\251.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\256.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\267.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\277.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\278.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\287.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\296.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\299.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\303.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\317.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\32.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\326.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\332.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\333.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\34.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\346.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\358.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\36.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\373.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\375.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\384.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\392.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\397.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\40.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\404.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\408.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\423.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\430.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\431.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\434.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\449.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\450.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\456.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\463.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\466.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\48.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\483.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\488.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\499.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\510.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\515.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\517.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\518.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\519.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\533.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\543.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\549.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\553.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\561.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\571.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\573.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\593.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\597.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\598.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\599.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\6.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\620.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\622.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\625.jpg,0,right,0,"{""label"": 0}
+"
+WITHOUT RIGHT\631.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\641.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\642.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\646.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\651.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\659.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\673.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\678.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\681.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\694.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\696.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\705.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\71.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\712.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\73.jpg,0,right,1,"{""label"": 1}
+"
+WITHOUT RIGHT\89.jpg,0,right,1,"{""label"": 1}
+"

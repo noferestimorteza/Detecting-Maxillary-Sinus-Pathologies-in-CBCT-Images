@@ -1,0 +1,21 @@
+Set,Row,Model,Images,TN,FP,FN,TP
+all,M1,Ratio only,472,233,84,52,103
+all,M2,VGG16,472,288,29,17,138
+all,M4,ResNet50,472,284,33,11,144
+all,M6,DenseNet121,472,271,46,18,137
+all,M8,EfficientNetB0,472,285,32,28,127
+all,M3,VGG16 + ratio,472,280,37,15,140
+all,M5,ResNet50 + ratio,472,291,26,28,127
+all,M7,DenseNet121 + ratio,472,269,48,20,135
+all,M9,EfficientNetB0 + ratio,472,254,63,14,141
+both,M1,Ratio only,222,116,17,34,55
+both,M2,VGG16,222,122,11,9,80
+both,M4,ResNet50,222,117,16,8,81
+both,M6,DenseNet121,222,113,20,9,80
+both,M8,EfficientNetB0,222,124,9,14,75
+both,M3,VGG16 + ratio,222,119,14,9,80
+both,M5,ResNet50 + ratio,222,119,14,13,76
+both,M7,DenseNet121 + ratio,222,115,18,11,78
+both,M9,EfficientNetB0 + ratio,222,113,20,7,82
+vlm,VLM,medgemma-4b-it,466,80,235,29,122
+vlm,VLM,qwen3-vl-8b-instruct,466,217,98,106,45
